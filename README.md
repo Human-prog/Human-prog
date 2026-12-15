@@ -74,11 +74,11 @@ A hardware-focused project exploring electronics engineering and PCB design work
 
 ### Overall GitHub Activity
 
-<img src="https://ghstats.dev/api/card?username=nabu&theme=forest" alt="Nabu GitHub Statistics" />
+<img src="https://ghstats.dev/api/card?username=Human-prog&theme=forest" alt="Nabu GitHub Statistics" />
 
 ### Most Used Languages
 
-<img src="https://ghstats.dev/api/langs?username=nabu&theme=forest&layout=donut" alt="Most Used Languages" />
+<img src="https://ghstats.dev/api/langs?username=Human-prog&theme=forest&layout=donut" alt="Most Used Languages" />
 
 ### Contribution Streak
 
@@ -86,7 +86,7 @@ A hardware-focused project exploring electronics engineering and PCB design work
 
 ### Contribution Activity
 
-<img src="https://ghstats.dev/api/sparkline?username=nabu&days=90&width=800&height=150&line_color=00C896&title=Contribution%20Activity" alt="90-Day Contribution Activity" />
+<img src="https://ghstats.dev/api/sparkline?username=Human-progu&days=90&width=800&height=150&line_color=00C896&title=Contribution%20Activity" alt="90-Day Contribution Activity" />
 
 </div>
 
