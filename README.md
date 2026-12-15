@@ -68,17 +68,25 @@ A hardware-focused project exploring electronics engineering and PCB design work
 
 ---
 
-## GITHUB ACTIVITY
+## GITHUB STATISTICS
 
 <div align="center">
 
-<a href="https://github.com/Human-prog">
-  <img src="https://img.shields.io/badge/GitHub-View%20My%20Profile-00C896?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub Profile"/>
-</a>
+### Overall GitHub Activity
 
-<br/><br/>
+<img src="./profile/stats.svg" alt="Nabu GitHub Statistics" width="495"/>
 
-Explore my repositories, projects, experiments, and contributions.
+### Most Used Languages
+
+<img src="./profile/languages.svg" alt="Nabu Most Used Languages" width="495"/>
+
+### Contribution Streak
+
+<img src="./profile/streak.svg" alt="Nabu Contribution Streak" width="495"/>
+
+### Contribution Activity
+
+<img src="./profile/contribution-snake.svg" alt="Nabu GitHub Contribution Activity" width="100%"/>
 
 </div>
 
