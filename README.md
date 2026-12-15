@@ -72,10 +72,6 @@ A hardware-focused project exploring electronics engineering and PCB design work
 
 <div align="center">
 
-### Overall GitHub Activity
-
-<img src="./profile/stats.svg" alt="Nabu GitHub Statistics" width="495"/>
-
 ### Most Used Languages
 
 <img src="./profile/languages.svg" alt="Nabu Most Used Languages" width="495"/>
