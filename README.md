@@ -11,7 +11,7 @@
   <a href="https://www.linkedin.com/in/arega-dawit-bb0123368/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-00C896?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://github.com/nabu">
+  <a href="https://github.com/Human-prog">
     <img src="https://img.shields.io/badge/GitHub-Follow-00C896?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
@@ -68,25 +68,17 @@ A hardware-focused project exploring electronics engineering and PCB design work
 
 ---
 
-## GITHUB STATISTICS
+## GITHUB ACTIVITY
 
 <div align="center">
 
-### Overall GitHub Activity
+<a href="https://github.com/Human-prog">
+  <img src="https://img.shields.io/badge/GitHub-View%20My%20Profile-00C896?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub Profile"/>
+</a>
 
-<img src="https://ghstats.dev/api/card?username=Human-prog&theme=forest" alt="Nabu GitHub Statistics" />
+<br/><br/>
 
-### Most Used Languages
-
-<img src="https://ghstats.dev/api/langs?username=Human-prog&theme=forest&layout=donut" alt="Most Used Languages" />
-
-### Contribution Streak
-
-<img src="https://streak-stats.demolab.com/?user=nabu&theme=dark&hide_border=true&ring=00C896&fire=00C896&currStreakLabel=00C896" alt="GitHub Contribution Streak" />
-
-### Contribution Activity
-
-<img src="https://ghstats.dev/api/sparkline?username=Human-progu&days=90&width=800&height=150&line_color=00C896&title=Contribution%20Activity" alt="90-Day Contribution Activity" />
+Explore my repositories, projects, experiments, and contributions.
 
 </div>
 
@@ -134,5 +126,9 @@ I'm always looking for opportunities to develop new skills, work on meaningful p
 *Build with purpose. Learn without limits.*
 
 <img src="https://img.shields.io/badge/DESIGNED%20WITH-PURPOSE-00C896?style=flat-square" alt="Designed With Purpose"/>
+
+<br/>
+
+**EST. THROUGH CURIOSITY. BUILT THROUGH ENGINEERING.**
 
 </div>
