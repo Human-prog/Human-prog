@@ -28,7 +28,7 @@
 
 ## ABOUT ME
 
-I'm a high school student at interested in computer engineering, software development, artificial intelligence, and cybersecurity.
+I'm a high school student interested in computer engineering, software development, artificial intelligence, and cybersecurity.
 
 I enjoy exploring how technology works beneath the surface, building software, experimenting with infrastructure, and connecting hardware with software.
 
